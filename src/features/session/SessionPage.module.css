@@ -1,0 +1,29 @@
+.board {
+  background: #f59f2f;
+  border: 6px solid #8a6d1c;
+  border-radius: 4px;
+  color: #1a1a1a;
+  transition: background-color 200ms ease;
+}
+
+.board[data-flash='signal'] {
+  background: #ffd43b;
+}
+
+.title {
+  font-family: 'Bree Serif', Georgia, serif;
+  font-size: clamp(40px, 8vw, 64px);
+  color: #1a1a1a;
+}
+
+.serif {
+  font-family: 'Bree Serif', Georgia, serif;
+}
+
+.startButton {
+  font-family: 'Bree Serif', Georgia, serif;
+  font-size: 28px;
+  color: #2f9e44;
+  border: 3px solid #2f9e44;
+  min-width: 200px;
+}
